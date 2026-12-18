@@ -14,6 +14,7 @@ if(BUILD_TESTING)
     find_package(GTest CONFIG REQUIRED)
     add_executable(unit_tests
         tests/complex_pipeline_ut.cpp
+        tests/lazy_ut.cpp
         tests/dir_ut.cpp
         tests/join_result_ut.cpp
         tests/kv_ut.cpp
